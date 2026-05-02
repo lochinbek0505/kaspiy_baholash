@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "672146047714",
+    "project_id": "talim-f0465",
+    "storage_bucket": "talim-f0465.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:672146047714:android:9bdf55db027ae866b354bb",
+        "android_client_info": {
+          "package_name": "com.example.kaspiy_baholash"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAr8oWB8vVMiR9JF-apzb22CdTnzk29FI8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
