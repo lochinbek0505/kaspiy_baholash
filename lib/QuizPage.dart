@@ -199,11 +199,7 @@ class _QuizPageState extends State<QuizPage> {
   }
 
   void _navigateBackToHomePage() {
-    Navigator.pushAndRemoveUntil(
-      context,
-      MaterialPageRoute(builder: (context) => const HomePage()),
-          (Route<dynamic> route) => false, // Barcha oldingi oynalarni yopib tashlaydi
-    );
+    Navigator.pop(context);
   }
 
   @override
