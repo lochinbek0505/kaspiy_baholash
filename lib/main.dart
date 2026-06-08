@@ -64,7 +64,7 @@ class MainPage extends StatelessWidget {
 
               // Sarlavha
               const Text(
-                "KASPIY REYTING",
+                "Kadrlarni tanlash jarayoni ularni baholashni amalga oshiruvchi avtomatlashtirilgan test tizmi",
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 28,

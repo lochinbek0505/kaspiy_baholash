@@ -67,7 +67,6 @@ class _ResumeFormState extends State<ResumeForm> {
         final data = doc1.data() as Map<String, dynamic>;
         posis = data['pos'].toString();
         send = data['send'].toString();
-
         if (posis == 'true') {
           final docc = await db.collection("resume").doc(widget.uidd).get();
           if (docc.exists) {

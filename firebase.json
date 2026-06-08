@@ -1,1 +1,46 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"talim-f0465","appId":"1:672146047714:android:9bdf55db027ae866b354bb","fileOutput":"android/app/google-services.json"}},"ios":{"default":{"projectId":"talim-f0465","appId":"1:672146047714:ios:27ce6d448957255cb354bb","uploadDebugSymbols":false,"fileOutput":"ios/Runner/GoogleService-Info.plist"}},"dart":{"lib/firebase_options.dart":{"projectId":"talim-f0465","configurations":{"android":"1:672146047714:android:9bdf55db027ae866b354bb","ios":"1:672146047714:ios:27ce6d448957255cb354bb","web":"1:672146047714:web:ce415a80f468136cb354bb","windows":"1:672146047714:web:677f8075eb2727e0b354bb"}}}}}}
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "talim-f0465",
+          "appId": "1:672146047714:android:9bdf55db027ae866b354bb",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "talim-f0465",
+          "appId": "1:672146047714:ios:27ce6d448957255cb354bb",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "talim-f0465",
+          "configurations": {
+            "android": "1:672146047714:android:9bdf55db027ae866b354bb",
+            "ios": "1:672146047714:ios:27ce6d448957255cb354bb",
+            "web": "1:672146047714:web:ce415a80f468136cb354bb",
+            "windows": "1:672146047714:web:677f8075eb2727e0b354bb"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

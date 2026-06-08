@@ -67,7 +67,7 @@ class _HomePageState extends State<HomePage> {
         foregroundColor: Colors.white,
         elevation: 0,
         title: const Text(
-          "KASPIY BAHOLASH",
+          "Kadrlarni tanlash jarayoni ularni baholashni amalga oshiruvchi avtomatlashtirilgan test tizmi",
           style: TextStyle(fontFamily: 'Inika', fontSize: 18, fontWeight: FontWeight.bold),
         ),
         actions: [
